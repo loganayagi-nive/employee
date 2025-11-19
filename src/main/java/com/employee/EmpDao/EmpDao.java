@@ -24,6 +24,11 @@ public class EmpDao {
 		List<Employee>e=er.findAll();
 		return e;
 	}
+	public List<Employee> getNew()
+	{
+		List<Employee>e=er.findAll();
+		return e;
+	}
 	public String putData(Employee e,Integer a)
 	{
 		Employee x=er.findById(a).get();

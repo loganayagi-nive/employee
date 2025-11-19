@@ -34,6 +34,12 @@ public class EmpController {
 		
 		return es.getData1();
 	}
+	@GetMapping(value="getNew")
+	public List<Employee> getNew()
+	{
+		return es.getNew();
+	}
+	
 	@PutMapping(value="putData/{a}")
 	public String putData(@RequestBody Employee e,@PathVariable Integer a)
 	{

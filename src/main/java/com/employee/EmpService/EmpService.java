@@ -22,6 +22,11 @@ public class EmpService {
 	{
 		return ed.getData1();
 	}
+	public List<Employee> getNew()
+	{
+		return ed.getNew();
+	}
+	
 	public String putData(Employee e,Integer a)
 	{
 		return ed.putData(e,a);
